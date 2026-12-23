@@ -20,7 +20,7 @@ Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz: DE 35022/
 
 ## Öffnungszeiten des Büros
 
-Donnerstag von 10 bis 12 Uhr<br>
+Donnerstags von 10 bis 12 Uhr<br>
 und nach Absprache
 
 ## Datenschutzerklärung
