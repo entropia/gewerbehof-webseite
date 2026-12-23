@@ -4,7 +4,7 @@ hide:
 - footer
 ---
 ## Kleidertauschparty von Greenpeace 
-*18.04.2026* ab 11:00 im Gewerbehof 
+*17.04.2027* ab 11:00 im Gewerbehof 
 -----------------------------------------------------------------------
 ## Gewerbehoffest
 
