@@ -8,4 +8,4 @@ hide:
 
 ![Kleidertauschparty <](https://gewerbehof-karlsruhe.de/img/Kleidertauschparty.jpg)
 
-Bringe max. 3 Kleidungsstücke mit (keine Schuhe) und nimm so viele Du möchtest.
+Bringe max. 3 Kleidungsstücke mit (keine Schuhe) und nimm so viele Du möchtest...
